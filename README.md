@@ -6,7 +6,7 @@ Local-first browser tools — everyday, dev & crypto. Nothing leaves your device
 
 <!-- toolboxes:start -->
 | Toolbox | What's inside | Tools |
-|---|---|---|---|
+|---|---|---|
 | [🪄 Utilities](https://ai-pavel.github.io/cryptobench/utilities/) | Everyday utilities: time, text, files and media | 17 |
 | [🧑‍💻 Developer](https://ai-pavel.github.io/cryptobench/dev/) | Developer utilities: JSON, encoding, tokens, regex, diffs, bits and bytes | 21 |
 | [🔐 Cryptography](https://ai-pavel.github.io/cryptobench/crypto/) | Hashes, HMAC, key derivation, encryption, keys, signatures, certificates and secrets | 16 |
