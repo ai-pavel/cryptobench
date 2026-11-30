@@ -9,7 +9,7 @@ Local-first browser tools — everyday, dev & crypto. Nothing leaves your device
 |---|---|---|
 | [🪄 Utilities](https://ai-pavel.github.io/cryptobench/utilities/) | Everyday utilities: time, text, files and media | 17 |
 | [🧑‍💻 Developer](https://ai-pavel.github.io/cryptobench/dev/) | Developer utilities: JSON, encoding, tokens, regex, diffs, bits and bytes | 21 |
-| [🔐 Cryptography](https://ai-pavel.github.io/cryptobench/crypto/) | Hashes, HMAC, key derivation, encryption, keys, signatures, certificates and secrets | 16 |
+| [🔐 Crypto](https://ai-pavel.github.io/cryptobench/crypto/) | Hashes, HMAC, key derivation, encryption, keys, signatures, certificates and secrets | 16 |
 | [🪙 Bitcoin](https://ai-pavel.github.io/cryptobench/bitcoin/) | Bitcoin: blocks, transactions, PSBTs, keys, addresses and HD wallets | 18 |
 | [💠 EVM](https://ai-pavel.github.io/cryptobench/evm/) | Ethereum and EVM: units, addresses, ABI, transactions and signatures | 12 |
 | [🌞 Solana](https://ai-pavel.github.io/cryptobench/solana/) | Solana: keys, addresses, PDAs, token accounts, transactions and signatures | 11 |
