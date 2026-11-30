@@ -17,7 +17,7 @@ Local-first browser tools — everyday, dev & crypto. Nothing leaves your device
 | [🔵 Cardano](https://ai-pavel.github.io/cryptobench/cardano/) | Cardano: addresses, stake keys, native assets, CBOR transactions and signatures | 9 |
 | [💧 Sui](https://ai-pavel.github.io/cryptobench/sui/) | Sui: addresses, keys, BCS, transactions, object IDs and signatures | 9 |
 | [⚛️ Cosmos](https://ai-pavel.github.io/cryptobench/cosmos/) | Cosmos SDK chains: addresses across chains, IBC, keys, transactions and signatures | 8 |
-| [🟣 Polkadot](https://ai-pavel.github.io/cryptobench/polkadot/) | Polkadot and Substrate chains: SS58 addresses, SCALE, storage keys, keys and signatures | 11 |
+| [🟣 Polkadot](https://ai-pavel.github.io/cryptobench/polkadot/) | Polkadot chains: SS58 addresses, SCALE, storage keys, keys and signatures | 11 |
 <!-- toolboxes:end -->
 
 Everything runs client-side in the browser: files and keys never leave the device.
